@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangga Aji Sayekti — Writer Resume</title>
+    <style>
+        /* ============ CLASSIC RESUME STYLESHEET ============ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            background: #e9e9e9;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", Times, serif;
+            font-size: 11.5pt;
+            line-height: 1.45;
+            color: #000;
+            background: #e9e9e9;
+            padding: 24px 12px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a, a:visited, a:active {
+            color: #000;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .entry a, .entry a:visited {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .entry a:hover {
+            text-decoration: underline;
+        }
+
+        @media print {
+            a, a:visited {
+                color: #000 !important;
+                text-decoration: none !important;
+            }
+        }
+
+        .page {
+            width: 8.5in;
+            max-width: 100%;
+            margin: 0 auto;
+            background: #fff;
+            padding: 0.65in 0.7in 0.7in;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, .18);
+        }
+
+        /* ---------- HEADER ---------- */
+        .header {
+            text-align: center;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #000;
+            margin-bottom: 16px;
+        }
+
+        .name {
+            font-size: 22pt;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            line-height: 1.15;
+        }
+
+        .role {
+            font-size: 11.5pt;
+            margin-top: 4px;
+            letter-spacing: .2px;
+        }
+
+        .contact {
+            font-size: 10.5pt;
+            margin-top: 6px;
+            line-height: 1.5;
+        }
+
+        .contact a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- SECTIONS ---------- */
+        section {
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-size: 11.5pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            border-bottom: 1px solid #000;
+            padding-bottom: 2px;
+            margin-bottom: 9px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        /* ---------- ENTRIES ---------- */
+        .entry {
+            margin-bottom: 13px;
+            page-break-inside: avoid;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .entry-left {
+            flex: 1 1 auto;
+        }
+
+        .entry-title {
+            font-weight: bold;
+            font-size: 11.5pt;
+        }
+
+        .entry-org {
+            font-style: italic;
+            font-size: 11pt;
+        }
+
+        .entry-right {
+            flex: 0 0 auto;
+            text-align: right;
+            font-size: 10.5pt;
+            white-space: nowrap;
+        }
+
+        .entry-loc {
+            font-size: 10.5pt;
+            font-style: italic;
+            margin-top: 1px;
+        }
+
+        ul {
+            margin: 5px 0 0 18px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 2px;
+            padding-left: 2px;
+        }
+
+        .stack {
+            margin-top: 2px;
+            font-size: 10.5pt;
+            font-style: italic;
+        }
+
+        /* ---------- PORTFOLIO ---------- */
+        .portfolio-list {
+            margin-left: 18px;
+        }
+
+        .portfolio-list li {
+            margin-bottom: 4px;
+        }
+
+        .portfolio-list a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .portfolio-list a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- CERTIFICATIONS ---------- */
+        .cert-list {
+            margin-left: 18px;
+        }
+
+        .cert-list li {
+            margin-bottom: 3px;
+        }
+
+        .cert-issuer {
+            font-style: italic;
+        }
+
+        .cert-year {
+            font-size: 10.5pt;
+        }
+
+        /* ---------- SKILLS ---------- */
+        .skill-line {
+            margin-bottom: 4px;
+            text-align: left;
+        }
+
+        .skill-line strong {
+            font-weight: bold;
+        }
+
+        /* ---------- EDUCATION ---------- */
+        .edu-degree {
+            font-style: italic;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width:820px) {
+            .page {
+                padding: 32px 22px 40px;
+            }
+            .name {
+                font-size: 18pt;
+            }
+            .entry-head {
+                flex-direction: column;
+                gap: 0;
+            }
+            .entry-right {
+                text-align: left;
+                white-space: normal;
+            }
+        }
+
+        /* ---------- PRINT ---------- */
+        @page {
+            size: Letter;
+            margin: 0.6in 0.65in;
+        }
+
+        @media print {
+            html, body {
+                background: #fff;
+            }
+            body {
+                padding: 0;
+                font-size: 10.5pt;
+                line-height: 1.35;
+            }
+            .page {
+                width: auto;
+                max-width: none;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+            .name {
+                font-size: 19pt;
+            }
+            section {
+                margin-bottom: 12px;
+            }
+            .entry {
+                margin-bottom: 10px;
+            }
+            a {
+                color: #000;
+                text-decoration: none;
+            }
+            h2 {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- ================= HEADER ================= -->
+        <header class="header">
+            <div class="name">Hangga Aji Sayekti</div>
+            <div class="role">Technical Writer &middot; Developer Educator &middot; Software Engineer</div>
+            <div class="contact">
+                Greater Yogyakarta, Indonesia &nbsp;|&nbsp;
+                <a target="_blank" href="https://hangga.web.id">hangga.web.id</a> &nbsp;|&nbsp;
+                Available for Technical Writing &amp; Content Roles
+            </div>
+        </header>
+
+        <!-- ================= PROFESSIONAL SUMMARY ================= -->
+        <section>
+            <h2>Professional Summary</h2>
+            <p>
+                Technical writer and developer-focused content creator with a hands-on background in software engineering, application security, and mathematics. Published by established technology platforms, with experience turning complex concepts into accurate, actionable tutorials, code-backed explanations, and security research writeups. Combines editorial clarity with practical engineering judgment to create content developers can understand, trust, and apply.
+            </p>
+        </section>
+
+        <!-- ================= PORTFOLIO ================= -->
+        <section>
+            <h2>SELECTED PUBLICATIONS</h2>
+            <ul class="portfolio-list">
+                <li>
+                    <strong><a target="_blank" href="https://www.theresearchcode.com/articles/mathematics-open-mouth-detection" rel="noopener">
+                        The Research Code
+                    </a></strong> — Expert Writer · Computer Science &amp; Mathematics
+                </li>
+                <li>
+                    <strong><a target="_blank" href="https://www.baeldung.com/author/hanggaajisayekti" rel="noopener">
+                        Baeldung
+                    </a></strong> — Technical Author · Java &amp; Kotlin
+                </li>
+                <li>
+                    <strong><a target="_blank" href="https://circleci.com/blog/author/hangga-aji-sayekti/" rel="noopener">
+                        CircleCI
+                    </a></strong> — Technical Reviewer &amp; Author
+                </li>
+                <li>
+                    <strong><a target="_blank" href="https://docs.vultr.com/author/hangga-aji-sayekti" rel="noopener">
+                        Vultr
+                    </a></strong> — Technical Author · Cloud &amp; Serverless
+                </li>
+                <li>
+                    <strong><a target="_blank" href="https://linuxhandbook.com/author/hangga/" rel="noopener">
+                        Linux Handbook
+                    </a></strong> — Technical Author · Linux &amp; Security
+                </li>
+            </ul>
+        </section>
+
+        <!-- ================= WRITING EXPERIENCE ================= -->
+        <section>
+            <h2>Writing Experience</h2>
+
+            <!-- The Research Code -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <a target="_blank" href="https://www.theresearchcode.com/authors/db2a6c033db7bda4719f94ab180edb9c" rel="noopener">
+                            <span class="entry-title">Expert Writer — Computer Science &amp; Mathematics</span>
+                        </a><br>
+                        <span class="entry-org">The Research Code &middot; Seasonal</span>
+                    </div>
+                    <div class="entry-right">Sep 2026 – Present</div>
+                </div>
+                <div class="entry-loc">Remote</div>
+                <ul>
+                    <li>Selected as an expert contributor covering computer science, mathematics, and technology.</li>
+                    <li>Selected as featured article for October 2026, recognizing the quality and relevance of technical writing in computer science and mathematics.</li>
+                    <!-- <li>Turn complex technical concepts, emerging technologies, and scientific findings into clear, accessible articles grounded in practical relevance.</li> -->
+                </ul>
+            </div>
+
+            <!-- CircleCI -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <a target="_blank" href="https://circleci.com/blog/author/hangga-aji-sayekti/">
+                            <span class="entry-title">Technical Code Reviewer &amp; Tech Author</span>
+                        </a><br>
+                        <span class="entry-org">CircleCI &middot; Freelance</span>
+                    </div>
+                    <div class="entry-right">Feb 2025 – Jul 2026</div>
+                </div>
+                <div class="entry-loc">San Francisco, CA &middot; Remote</div>
+                <ul>
+                    <li><strong>Technical Code Reviewer</strong> — audited technical explanations, code samples, and repositories for accuracy, consistency, and reproducibility.</li>
+                    <li><strong>Tech Author</strong> — wrote practical, code-driven tutorials on CI/CD automation, application security testing, and JVM performance optimization, using real-world examples developers can adapt.</li>
+                </ul>
+            </div>
+
+            <!-- It's FOSS -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <a target="_blank" href="https://linuxhandbook.com/author/hangga/">
+                            <span class="entry-title">Author — Kali Linux &amp; Security</span>
+                        </a><br>
+                        <span class="entry-org">It's FOSS &middot; Freelance</span>
+                    </div>
+                    <div class="entry-right">Sep 2025 – Jan 2026</div>
+                </div>
+                <div class="entry-loc">Remote</div>
+                <ul>
+                    <li>Helped establish cybersecurity and penetration testing as a new content category for Linux Handbook.</li>
+                    <li>Published 10+ articles on Kali Linux, penetration testing, and offensive security, attracting 1.1K+ readers within the first few months.</li>
+                    <li>Created hands-on tutorials built around practical techniques, industry tools, and reproducible lab exercises.</li>
+                </ul>
+            </div>
+
+            <!-- Baeldung -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <a target="_blank" href="https://www.baeldung.com/author/hanggaajisayekti">
+                            <span class="entry-title">Author — Java and Kotlin Series</span>
+                        </a><br>
+                        <span class="entry-org">Baeldung &middot; Freelance</span>
+                    </div>
+                    <div class="entry-right">Oct 2023 – Oct 2024</div>
+                </div>
+                <div class="entry-loc">Bucharest, Romania &middot; Remote</div>
+                <ul>
+                    <li>Wrote practical Java and Kotlin tutorials that help developers solve real programming problems, spanning language features, JVM internals, and framework-specific challenges.</li>
+                    <li>Built reproducible sample projects and automated tests to verify solutions and demonstrate reliable implementation patterns.</li>
+                    <li>Worked with editors and technical reviewers to deliver technically accurate, clear, and developer-focused articles.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================= SOFTWARE ENGINEERING EXPERIENCE (SINGKAT) ================= -->
+        <section>
+            <h2>Software Engineering & Security Experience</h2>
+
+            <!-- Stealth -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <a target="_blank" href="https://hangga.web.id/security-writeups/">
+                            <span class="entry-title">Software Development | Application Security | Technical Writing</span>
+                        </a><br>
+                        <span class="entry-org">Stealth &middot; Freelance</span>
+                    </div>
+                    <div class="entry-right">Aug 2024 – Present</div>
+                </div>
+                <ul>
+                    <li>Investigate application security issues across web, API, and mobile environments, assessing exploitability, attack scenarios, and real-world security impact.</li>
+                    <li>Translate findings into security research writeups, vulnerability analyses, and hands-on tutorials for personal and third-party publications.</li>
+                </ul>
+            </div>
+
+            <!-- Kredibel - Head -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Head of Product and Engineering</span><br>
+                        <span class="entry-org">Kredibel &middot; Full-time</span>
+                    </div>
+                    <div class="entry-right">Aug 2023 – Feb 2025</div>
+                </div>
+                <div class="entry-loc">Jakarta, Indonesia &middot; Remote</div>
+                <ul>
+                    <li>Researched and evaluated feature opportunities against user needs and business priorities, and assessed technologies and libraries to support the product roadmap.</li>
+                    <li>Resolved release and distribution issues across Google Play and the Apple App Store while remaining hands-on with software development.</li>
+                </ul>
+            </div>
+
+            <!-- Kredibel - Senior -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Senior Software Engineer — Mobile Platform</span><br>
+                        <span class="entry-org">Kredibel &middot; Full-time</span>
+                    </div>
+                    <div class="entry-right">Sep 2020 – Feb 2025</div>
+                </div>
+                <div class="entry-loc">Jakarta, Indonesia &middot; Remote</div>
+                <ul>
+                    <li>Led the development and launch of the company’s first native Android and iOS applications.</li>
+                    <li>Designed and built the Android-based Kredibel Vision SDK, bringing identity-verification capabilities to partner applications.</li>
+                    <li>Introduced the company’s first private Maven repository to standardize SDK distribution, dependency management, and versioning.</li>
+                </ul>
+            </div>
+
+            <!-- Sebangsa - Lead -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Lead Engineer</span><br>
+                        <span class="entry-org">Sebangsa Network &middot; Full-time</span>
+                    </div>
+                    <div class="entry-right">Aug 2015 – Mar 2020</div>
+                </div>
+                <div class="entry-loc">Yogyakarta, Indonesia &middot; Hybrid</div>
+                <ul>
+                    <li>Led the engineering team behind an Android application recognized as one of Google Play’s Best Apps of 2015.</li>
+                    <li>Built and mentored the Android engineering team, establishing code-review standards, development workflows, and release practices.</li>
+                </ul>
+            </div>
+
+            <!-- Sebangsa - Senior Android -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Senior Android Developer</span><br>
+                        <span class="entry-org">Sebangsa Network &middot; Full-time</span>
+                    </div>
+                    <div class="entry-right">2015 – 2017</div>
+                </div>
+                <div class="entry-loc">Yogyakarta, Indonesia</div>
+                <ul>
+                    <li>Contributed to the Sebangsa, Arena, and “M” products while mentoring junior engineers.</li>
+                </ul>
+            </div>
+
+            <!-- Sebangsa - Android Developer -->
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Android Developer</span><br>
+                        <span class="entry-org">Sebangsa Network &middot; Full-time</span>
+                    </div>
+                    <div class="entry-right">Jan 2013 – Aug 2015</div>
+                </div>
+                <div class="entry-loc">Yogyakarta, Indonesia</div>
+                <ul>
+                    <li>Built the Sebangsa applications from the ground up.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================= EARLIER EXPERIENCE (SINGKAT) ================= -->
+        <section>
+            <!-- <h2>Earlier Experience</h2> -->
+
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">
+                            Earlier Engineering Experience
+                        </span>
+                    </div>
+
+                    <div class="entry-right">
+                        2008 – 2015
+                    </div>
+                </div>
+
+                <ul>
+                    <li>
+                        Progressed from Delphi and information-system development into
+                        Web and Mobile engineering, building experience across software
+                        development, mobile platforms, and production systems.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Layout Editor -->
+            <!-- <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Layout Editor</span><br>
+                        <span class="entry-org">CV Mutiara Tiga Prima &middot; Part-time</span>
+                    </div>
+                    <div class="entry-right">2003 – 2004</div>
+                </div>
+                <div class="entry-loc">Yogyakarta, Indonesia</div>
+                <ul>
+                    <li>Prepared print layouts in CorelDRAW 11 and handled prepress tasks including plate output, mirrored printing, and tracing-paper output; coordinated handoff to machine operators and supported finishing.</li>
+                </ul>
+            </div> -->
+        </section>
+
+        <!-- ================= EDUCATION ================= -->
+        <section>
+            <h2>Education</h2>
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-left">
+                        <span class="entry-title">Yogyakarta State University</span><br>
+                        <span class="edu-degree">Bachelor (S1) — Mathematics</span>
+                    </div>
+                </div>
+                <div class="entry-loc">Yogyakarta, Indonesia</div>
+            </div>
+        </section>
+
+        <!-- ================= CERTIFICATIONS ================= -->
+        <section>
+            <h2>Licenses &amp; Certifications</h2>
+            <ul class="cert-list">
+                <li>
+                    <strong><a href="https://www.credly.com/badges/a03ff500-6cf4-4d01-87b9-f5bbbba83cc4/public_url" target="_blank" rel="noopener">Ethical Hacker</a></strong>
+                    — <span class="cert-issuer">Cisco Networking Academy</span>
+                    <span class="cert-year">(Nov 2025)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.credly.com/badges/52884290-392f-408e-9016-9e5459ce93b8/public_url" target="_blank" rel="noopener">Secure AI/ML-Driven Software Development (LFEL1012)</a></strong>
+                    — <span class="cert-issuer">The Linux Foundation</span>
+                    <span class="cert-year">(Nov 2025)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.credly.com/badges/f9dbc237-4bce-4084-8372-cc88dc0231e8/public_url" target="_blank" rel="noopener">Creating Effective Documentation for Developers</a></strong>
+                    — <span class="cert-issuer">The Linux Foundation</span>
+                    <span class="cert-year">(Nov 2025)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.credly.com/badges/4e82b187-15af-486d-a16f-476080712cec/public_url" target="_blank" rel="noopener">Understanding the OWASP® Top 10 Security Threats (SKF100)</a></strong>
+                    — <span class="cert-issuer">The Linux Foundation</span>
+                    <span class="cert-year">(Nov 2025)</span>
+                </li>
+                <li>
+                    <strong><a href="https://learn.eccouncil.org/certificate/6c69658e-c781-4270-a4f2-7153eed0f0e3" target="_blank" rel="noopener">Android Bug Bounty Hunting: Hunt Like a Rat</a></strong>
+                    — <span class="cert-issuer">EC-Council</span>
+                    <span class="cert-year">(Jul 2025, ID 6c69658e)</span>
+                </li>
+                <li>
+                    <strong><a href="https://learn.eccouncil.org/certificate/f773daad-2dfd-4501-adff-940124dd7d60" target="_blank" rel="noopener">SQL Injection Attacks</a></strong>
+                    — <span class="cert-issuer">EC-Council</span>
+                    <span class="cert-year">(Jul 2025, ID f773daad)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.hackerrank.com/certificates/fb5eb8a41cc2" target="_blank" rel="noopener">JavaScript (Intermediate) Certificate</a></strong>
+                    — <span class="cert-issuer">HackerRank</span>
+                    <span class="cert-year">(May 2023, ID fb5eb8a41cc2)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.hackerrank.com/certificates/3e3a63e4cea3" target="_blank" rel="noopener">SQL (Advanced) Certificate</a></strong>
+                    — <span class="cert-issuer">HackerRank</span>
+                    <span class="cert-year">(Jun 2023, ID 3e3a63e4cea3)</span>
+                </li>
+                <li>
+                    <strong><a href="https://raw.githubusercontent.com/hangga/hangga.github.io/refs/heads/main/images/certificates/iso-hangga.jpg" target="_blank" rel="noopener">ISO/IEC 27001:2022</a></strong>
+                    — <span class="cert-issuer">PT. Bhinneka Inti Global Data (BIG DATA)</span>
+                    <span class="cert-year">(Jun 2023, ID 003/ISO.AT-ISMS/VI/2023)</span>
+                </li>
+                <li>
+                    <strong><a href="https://raw.githubusercontent.com/hangga/cv/main/img/Hangga%20Aji%20Sayekti.jpg" target="_blank" rel="noopener">ISO/IEC 27001:2013</a></strong>
+                    — <span class="cert-issuer">PT. Bhinneka Inti Global Data (BIG DATA)</span>
+                    <span class="cert-year">(Jul 2022, ID 011/ISO-ISMS/VII/2022)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.hackerrank.com/certificates/59953a142421" target="_blank" rel="noopener">Problem Solving (Basic) Certificate</a></strong>
+                    — <span class="cert-issuer">HackerRank</span>
+                    <span class="cert-year">(May 2022, ID 59953a142421)</span>
+                </li>
+                <li>
+                    <strong><a href="https://www.hackerrank.com/certificates/8dc7f5e68465" target="_blank" rel="noopener">Rest API (Intermediate)</a></strong>
+                    — <span class="cert-issuer">HackerRank</span>
+                    <span class="cert-year">(Apr 2022, ID 8dc7f5e68465)</span>
+                </li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
