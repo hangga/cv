@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Resume of Hangga Aji Sayekti — Application Security Engineer, Software Engineer, and Technical Writer." name="description"/>
+<title>Hangga Aji Sayekti | Resume</title>
+<style>
+:root {
+  --ink: #17212b;
+  --muted: #586675;
+  --accent: #245b63;
+  --line: #dce3e7;
+  --paper: #ffffff;
+  --canvas: #edf1f2;
+}
+* { box-sizing: border-box; }
+html { background: var(--canvas); }
+body {
+  margin: 0; padding: 28px 16px;
+  color: var(--ink); background: var(--canvas);
+  font: 10.2pt/1.43 Inter, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); text-decoration: underline; }
+.page {
+  width: 8.5in; max-width: 100%; margin: 0 auto;
+  padding: .58in .66in .62in; background: var(--paper);
+  box-shadow: 0 12px 38px rgba(24, 42, 52, .09);
+}
+header { padding-bottom: 15px; border-bottom: 2px solid var(--accent); margin-bottom: 17px; }
+h1 { margin: 0; font-size: 25pt; line-height: 1.08; letter-spacing: -.7px; font-weight: 750; }
+.headline { margin-top: 6px; color: var(--accent); font-size: 11.2pt; font-weight: 650; letter-spacing: .05px; }
+.contact { margin-top: 8px; color: var(--muted); font-size: 9.3pt; }
+.contact span { white-space: nowrap; }
+section { margin: 0 0 15px; }
+h2 {
+  margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line);
+  color: var(--accent); font-size: 10pt; line-height: 1.2;
+  text-transform: uppercase; letter-spacing: 1.05px; font-weight: 750;
+}
+p { margin: 0; }
+.summary { font-size: 10.3pt; line-height: 1.48; }
+.skills { display: grid; grid-template-columns: 1fr; gap: 3px; }
+.skill { margin: 0; }
+.skill strong { color: var(--ink); }
+.entry { margin: 0 0 12px; break-inside: avoid; page-break-inside: avoid; }
+.role { margin: 5px 0 0 12px; padding-left: 11px; border-left: 1px solid var(--line); }
+.role .entry-head { margin-top: 1px; }
+.role ul { margin-top: 3px; }
+.role .stack { margin-top: 3px; }
+.entry:last-child { margin-bottom: 0; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.entry-main { min-width: 0; }
+.job { font-weight: 750; font-size: 10.6pt; }
+.org { color: var(--muted); font-size: 9.5pt; }
+.date { flex: 0 0 auto; color: var(--muted); font-size: 9.1pt; white-space: nowrap; text-align: right; }
+.location { color: var(--muted); font-size: 9pt; margin-top: 1px; }
+ul { margin: 4px 0 0 16px; padding: 0; }
+li { padding-left: 2px; margin: 0 0 2px; }
+.stack { margin-top: 3px; color: var(--muted); font-size: 9pt; }
+.stack strong { color: var(--ink); }
+.education-line { display: flex; justify-content: space-between; gap: 12px; }
+.cert-list { columns: 2; column-gap: 25px; margin: 0 0 0 16px; }
+.cert-list li { break-inside: avoid; margin-bottom: 4px; font-size: 9.1pt; }
+.cert-list em { color: var(--muted); font-style: normal; }
+@media (max-width: 700px) {
+  body { padding: 0; background: white; }
+  .page { width: 100%; padding: 25px 20px 32px; box-shadow: none; }
+  h1 { font-size: 22pt; }
+  .entry-head { display: block; }
+  .date { text-align: left; margin-top: 1px; }
+  .cert-list { columns: 1; }
+}
+@page { size: Letter; margin: .48in .55in; }
+@media print {
+  html, body { background: #fff; }
+  body { padding: 0; font-size: 9.5pt; line-height: 1.35; }
+  .page { width: auto; max-width: none; margin: 0; padding: 0; box-shadow: none; }
+  header { margin-bottom: 13px; padding-bottom: 11px; }
+  h1 { font-size: 21pt; }
+  section { margin-bottom: 11px; }
+  .entry { margin-bottom: 7px; }
+  a { text-decoration: none !important; }
+  .cert-list { columns: 2; }
+}
+
+/* LinkedIn-style hierarchy: single role = title then company; multi-role = company then indented titles. */
+.entry > .entry-head + .org { margin-top: 1px; }
+.entry > .entry-head + .org a { color: inherit; }
+.entry > .role { margin-left: 15px; padding-left: 12px; border-left: 2px solid var(--line); }
+.entry > .role .job { font-size: 10.2pt; }
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+<h1>Hangga Aji Sayekti</h1>
+<div class="headline">Application Security Engineer · Software Engineer · Technical Writer</div>
+<div class="contact">
+<span>Greater Yogyakarta, Indonesia</span>  · 
+    <span><a href="https://hangga.web.id" rel="noopener noreferrer" target="_blank">hangga.web.id</a></span>  · 
+    <span>Open to Security &amp; Engineering roles</span>
+</div>
+</header>
+<section>
+<h2>Professional Summary</h2>
+<p class="summary">Application security and software engineering professional with 18 years of experience building software, shipping mobile products, and helping engineering teams solve technical problems. Currently focused on web, API, and mobile application security, with hands-on work in vulnerability research, penetration testing, and secure code review. Also a technical writer and reviewer who turns complex engineering topics into practical, reproducible guidance for developers.</p>
+</section>
+<section>
+<h2>Core Skills</h2>
+<div class="skills">
+<p class="skill"><strong>Application Security:</strong> Web &amp; API Security, Mobile Security, AI-Powered Pentest, ARTEX, Penetration Testing, Vulnerability Research, Secure Code Review, OWASP Top 10, SQL Injection, Burp Suite, Kali Linux</p>
+<p class="skill"><strong>Software Engineering:</strong> Kotlin, Java, Android, Swift, iOS, JavaScript, PHP, REST APIs, PostgreSQL, MariaDB</p>
+<p class="skill"><strong>Build &amp; Delivery:</strong> CI/CD, CircleCI, Gradle, Maven, GitLab, Azure DevOps, Dependency Management, Release Engineering</p>
+<p class="skill"><strong>Writing &amp; Leadership:</strong> Technical Writing, Developer Documentation, Technical Review, Team Leadership</p>
+</div>
+</section>
+<section>
+<h2>Professional Experience</h2>
+<!-- Company: The Research Code -->
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Expert Writer — Computer Science &amp; Mathematics</div></div><div class="date">Sep 2026 – Present</div></div><div class="org"><a href="https://www.theresearchcode.com/authors/db2a6c033db7bda4719f94ab180edb9c" rel="noopener noreferrer" target="_blank">The Research Code</a> · Seasonal · Remote</div>
+
+<ul>
+<li>Selected as an invited expert writer to cover computer science, mathematics, and technology.</li>
+<li>Make complex technical concepts, emerging technologies, and scientific findings easier to understand and apply through clear, accessible writing.</li>
+</ul>
+</div>
+<!-- Independent / stealth work -->
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Software Development · Application Security · Technical Writing</div></div><div class="date">Aug 2024 – Present</div></div><div class="org"><a href="https://hangga.web.id/security-writeups/" rel="noopener noreferrer" target="_blank">Independent Practice</a> · Freelance · Aug 2024 – Present</div>
+
+<ul>
+<li>Investigate security weaknesses in web, API, and mobile applications, prioritizing practical exploitability and real-world impact.</li>
+<li>Turn research into security writeups and technical tutorials that explain the issue, its impact, and relevant technical details.</li>
+<li>Publish independent security research and developer-focused writing through personal and third-party platforms.</li>
+</ul>
+<div class="stack"><strong>Selected work:</strong> <a href="https://hangga.web.id/security-writeups/" rel="noopener noreferrer" target="_blank">Security Research</a> · <a href="https://hangga.web.id/writings/" rel="noopener noreferrer" target="_blank">Technical Writing</a></div>
+</div>
+<!-- Company: CircleCI -->
+<div class="entry">
+<div class="job"><a href="https://circleci.com/blog/author/hangga-aji-sayekti/" rel="noopener noreferrer" target="_blank">CircleCI</a></div>
+<div class="org">Freelance · 1 yr 6 mos · Remote · San Francisco, California, United States</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Technical Code Reviewer</div></div><div class="date">May 2025 – Jul 2026 · 1 yr 3 mos</div></div>
+<ul><li>Reviewed and validated technical content, code samples, and repositories to ensure technical accuracy and reproducibility.</li></ul>
+</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Tech Author</div></div><div class="date">Feb 2025 – Aug 2025 · 7 mos</div></div>
+<ul><li>Authored developer-focused tutorials covering CI/CD automation, application security testing, and JVM performance optimization using real-world examples.</li></ul>
+</div>
+</div>
+<!-- Company: It's FOSS / Linux Handbook -->
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Author — Kali Linux &amp; Security</div></div><div class="date">Sep 2025 – Jan 2026</div></div><div class="org"><a href="https://linuxhandbook.com/author/hangga/" rel="noopener noreferrer" target="_blank">It's FOSS / Linux Handbook</a> · Freelance · Remote</div>
+
+<ul>
+<li>Introduced cybersecurity and penetration testing as a new content category for Linux Handbook.</li>
+<li>Published 10+ articles on Kali Linux, penetration testing, and offensive security, attracting 1.1K+ readers within the first few months.</li>
+<li>Created practical tutorials built around real tools, repeatable techniques, and reproducible lab work.</li>
+</ul>
+</div>
+<!-- Company: Kredibel -->
+<div class="entry">
+<div class="job">Kredibel</div>
+<div class="org">Full-time · Remote · Jakarta, Indonesia</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Head of Product and Engineering</div></div><div class="date">Aug 2023 – Feb 2025</div></div>
+<ul>
+<li>Connected product needs with engineering execution by researching feature opportunities and evaluating technologies for the product roadmap.</li>
+<li>Helped keep releases moving by troubleshooting publication issues across Google Play and the Apple App Store.</li>
+<li>Stayed hands-on with software development while contributing to product and technical decisions.</li>
+</ul>
+</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Senior Software Engineer — Mobile Platform</div></div><div class="date">Sep 2020 – Feb 2025</div></div>
+<ul>
+<li>Built and launched Kredibel's first native Android and iOS applications, establishing the foundation for its mobile platform.</li>
+<li>Designed and developed Kredibel Vision SDK for Android, bringing identity-verification capabilities into partner applications.</li>
+<li>Set up the company's first private Maven repository, creating a consistent path for SDK distribution, dependency management, and versioning.</li>
+<li>Evaluated and integrated Google ML Kit, Firebase ML Kit, and Huawei ML Kit to support computer-vision and identity-verification use cases.</li>
+<li>Built proof-of-concept apps and technical prototypes to validate technology choices and support client demonstrations.</li>
+</ul>
+<div class="stack"><strong>Tech:</strong> Java, Kotlin, Android, Swift, SwiftUI, RxJava, Retrofit, Firebase, ML Kit, Alamofire, CoreData, Maven, Repsy.io, Azure DevOps, Google Artifact Registry</div>
+</div>
+</div>
+<!-- Company: Baeldung -->
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Author — Java &amp; Kotlin</div></div><div class="date">Oct 2023 – Oct 2024</div></div><div class="org"><a href="https://www.baeldung.com/author/hanggaajisayekti" rel="noopener noreferrer" target="_blank">Baeldung</a> · Freelance · Remote · Bucharest, Romania</div>
+
+<ul>
+<li>Published practical Java and Kotlin tutorials that help developers work through language features, JVM behavior, and framework-related problems.</li>
+<li>Backed explanations with reproducible sample projects and automated tests, so readers could verify the results themselves.</li>
+<li>Worked with editors and technical reviewers to deliver accurate, developer-friendly articles.</li>
+</ul>
+<div class="stack"><strong>Selected articles:</strong> Qualified this and Implicit this in Kotlin · Excluding Transitive Dependencies in Gradle · Configure Kotlin's Bytecode Version with Gradle</div>
+</div>
+<!-- Company: Sebangsa Network -->
+<div class="entry">
+<div class="job">Sebangsa Network</div>
+<div class="org">Full-time · Yogyakarta, Indonesia</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Lead Engineer</div></div><div class="date">Aug 2015 – Mar 2020</div></div>
+<ul>
+<li>Led engineering for an Android product recognized as one of Google Play's Best Apps of 2015, contributing across architecture, implementation, quality, and releases.</li>
+<li>Shipped multiple major Android releases while keeping stability, performance, and code quality in focus.</li>
+<li>Introduced code-review practices, development workflows, and release processes to help the team deliver more consistently.</li>
+</ul>
+</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Senior Android Developer</div></div><div class="date">2015 – 2017</div></div>
+<ul>
+<li>Contributed to the Sebangsa, Arena, and “M” Android projects.</li>
+<li>Introduced technologies including RxJava, Dagger, Retrofit, and MVP to improve application structure and maintainability.</li>
+<li>Mentored engineers and helped guide technical decisions across product development.</li>
+</ul>
+<div class="stack"><strong>Tech:</strong> Java, Android, RxJava, Retrofit, OkHttp, Gson, Firebase, Dagger, MVP, GitLab, Subversion</div>
+</div>
+<div class="role">
+<div class="entry-head"><div class="entry-main"><div class="job">Android Developer</div></div><div class="date">Jan 2013 – Aug 2015</div></div>
+<ul><li>Developed the Sebangsa Android applications from the ground up.</li></ul>
+<div class="stack"><strong>Tech:</strong> Java, Android, Retrofit, OkHttp, Gson, GCM, MVP, GitLab, Subversion</div>
+</div>
+</div>
+<!-- Other organizations -->
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Android Development Mentor</div></div><div class="date">Jun 2015 – Dec 2015</div></div><div class="org">Pondok Programmer · Bantul, Indonesia</div>
+
+<ul><li>Created course materials, sample projects, and a learning syllabus, then guided students through Android development and tracked their progress.</li></ul>
+</div>
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Web App Programmer</div></div><div class="date">Mar 2010 – Dec 2012</div></div><div class="org">Universitas Negeri Yogyakarta · Yogyakarta, Indonesia</div>
+
+<ul>
+<li>Built and maintained campus systems for student registration, financial monitoring, internet services, and the rector-election vote-counting system (SitungRek).</li>
+<li>Delivered websites for seminars and academic events, and supported IT training and campus activities.</li>
+</ul>
+<div class="stack"><strong>Tech:</strong> Delphi, PHP, CodeIgniter, HTML, CSS, jQuery, MySQL, PostgreSQL, Web Services, SOAP</div>
+</div>
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Desktop App Programmer</div></div><div class="date">Jun 2008 – Nov 2010</div></div><div class="org">CV. Solusi Netindo · Yogyakarta, Indonesia</div>
+
+<ul><li>Developed Windows business applications for management information, inventory, airline ticketing, and port operations.</li></ul>
+<div class="stack"><strong>Tech:</strong> Borland Delphi, InterBase, Firebird, SQL, Microsoft SQL Server</div>
+</div>
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Mathematics Tutor</div></div><div class="date">2003 – 2007</div></div><div class="org">Self-employed · Yogyakarta, Indonesia</div>
+
+<ul><li>Provided private Mathematics tutoring for elementary and junior-high students.</li></ul>
+</div>
+<div class="entry"><div class="entry-head"><div class="entry-main"><div class="job">Layout Editor</div></div><div class="date">2003 – 2004</div></div><div class="org">CV Mutiara Tiga Prima · Part-time · Yogyakarta, Indonesia</div>
+
+<ul><li>Prepared print layouts and production-ready artwork using CorelDRAW, and supported print-production workflows.</li></ul>
+</div>
+</section>
+<section>
+<h2>Education</h2>
+<div class="education-line">
+<div><strong>Yogyakarta State University</strong><br/><span class="org">Bachelor's Degree (S1) in Mathematics</span></div>
+<div class="date">Yogyakarta, Indonesia</div>
+</div>
+</section>
+<section>
+<h2>Certifications</h2>
+<ul class="cert-list">
+<li><a href="https://www.credly.com/badges/a03ff500-6cf4-4d01-87b9-f5bbbba83cc4/public_url" rel="noopener noreferrer" target="_blank"><strong>Ethical Hacker</strong> <em>— Cisco Networking Academy, Nov 2025</em></a></li>
+<li><a href="https://www.credly.com/badges/52884290-392f-408e-9016-9e5459ce93b8/public_url" rel="noopener noreferrer" target="_blank"><strong>Secure AI/ML-Driven Software Development (LFEL1012)</strong> <em>— The Linux Foundation, Nov 2025</em></a></li>
+<li><a href="https://www.credly.com/badges/f9dbc237-4bce-4084-8372-cc88dc0231e8/public_url" rel="noopener noreferrer" target="_blank"><strong>Creating Effective Documentation for Developers</strong> <em>— The Linux Foundation, Nov 2025</em></a></li>
+<li><a href="https://www.credly.com/badges/4e82b187-15af-486d-a16f-476080712cec/public_url" rel="noopener noreferrer" target="_blank"><strong>Understanding the OWASP Top 10 Security Threats (SKF100)</strong> <em>— The Linux Foundation, Nov 2025</em></a></li>
+<li><a href="https://learn.eccouncil.org/certificate/6c69658e-c781-4270-a4f2-7153eed0f0e3" rel="noopener noreferrer" target="_blank"><strong>Android Bug Bounty Hunting: Hunt Like a Rat</strong> <em>— EC-Council, Jul 2025</em></a></li>
+<li><a href="https://learn.eccouncil.org/certificate/f773daad-2dfd-4501-adff-940124dd7d60" rel="noopener noreferrer" target="_blank"><strong>SQL Injection Attacks</strong> <em>— EC-Council, Jul 2025</em></a></li>
+<li><a href="https://www.hackerrank.com/certificates/fb5eb8a41cc2" rel="noopener noreferrer" target="_blank"><strong>JavaScript (Intermediate)</strong> <em>— HackerRank, May 2023</em></a></li>
+<li><a href="https://www.hackerrank.com/certificates/3e3a63e4cea3" rel="noopener noreferrer" target="_blank"><strong>SQL (Advanced)</strong> <em>— HackerRank, Jun 2023</em></a></li>
+<li><a href="https://raw.githubusercontent.com/hangga/hangga.github.io/refs/heads/main/images/certificates/iso-hangga.jpg" rel="noopener noreferrer" target="_blank"><strong>ISO/IEC 27001:2022</strong> <em>— PT. Bhinneka Inti Global Data, Jun 2023</em></a></li>
+<li><a href="https://raw.githubusercontent.com/hangga/cv/main/img/Hangga%20Aji%20Sayekti.jpg" rel="noopener noreferrer" target="_blank"><strong>ISO/IEC 27001:2013</strong> <em>— PT. Bhinneka Inti Global Data, Jul 2022</em></a></li>
+<li><a href="https://www.hackerrank.com/certificates/59953a142421" rel="noopener noreferrer" target="_blank"><strong>Problem Solving (Basic)</strong> <em>— HackerRank, May 2022</em></a></li>
+<li><a href="https://www.hackerrank.com/certificates/8dc7f5e68465" rel="noopener noreferrer" target="_blank"><strong>REST API (Intermediate)</strong> <em>— HackerRank, Apr 2022</em></a></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
